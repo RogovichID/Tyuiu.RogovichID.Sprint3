@@ -15,7 +15,7 @@ namespace Tyuiu.RogovichID.Sprint3.Task0.V21.Test
 
             double res = ds.GetSumSeries(value, startValue, stopValue);
 
-            Assert.AreEqual(-63.72651618957617, res, 0.0001);
+            Assert.AreEqual(-63.726, res, 0.0001);
         }
     }
 }

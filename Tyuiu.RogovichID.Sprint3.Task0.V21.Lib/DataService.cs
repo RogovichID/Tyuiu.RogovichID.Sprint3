@@ -12,7 +12,7 @@ namespace Tyuiu.RogovichID.Sprint3.Task0.V21.Lib
                 sum += (Math.Pow(value, k) + 1.0 / 4) * Math.Sin(k);
             }
 
-            return sum;
+            return Math.Round(sum,3);
         }
     }
 }
