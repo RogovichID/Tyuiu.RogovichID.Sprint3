@@ -1,5 +1,4 @@
 ﻿using Tyuiu.RogovichID.Sprint3.Task4.V25.Lib;
-
 namespace Tyuiu.RogovichID.Sprint3.Task4.V25
 {
     class Program
@@ -18,24 +17,24 @@ namespace Tyuiu.RogovichID.Sprint3.Task4.V25
             Console.WriteLine("* Выполнил: Рогович И.Д. | ИБКС6-26-1                                    *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* На отрезке от -5 до 5 вычислить значение функции                       *");
+            Console.WriteLine("* На отрезке от -5 до 5 вычислить значение функции                        *");
             Console.WriteLine("* y = x / (cos(x) - sin(x)). При x = 0 прекратить вычисление.             *");
-            Console.WriteLine("* Полученные значения суммировать                                       *");
+            Console.WriteLine("* Полученные значения суммировать.                                       *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                       *");
             Console.WriteLine("***************************************************************************");
 
-            double a = 1;
+            int startValue = -5;
+            int stopValue = 5;
 
-            Console.WriteLine("Шаг изменения x: " + a);
-            Console.WriteLine("Начальное значение x: -5");
-            Console.WriteLine("Конечное значение x: 5");
+            Console.WriteLine("Начальное значение: " + startValue);
+            Console.WriteLine("Конечное значение: " + stopValue);
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            double res = ds.Calculate(a);
+            double res = ds.Calculate(startValue, stopValue);
 
             Console.WriteLine("Сумма значений функции = " + res);
 
