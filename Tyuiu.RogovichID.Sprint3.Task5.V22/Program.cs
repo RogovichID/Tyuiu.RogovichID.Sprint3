@@ -1,4 +1,5 @@
 ﻿using Tyuiu.RogovichID.Sprint3.Task5.V22.Lib;
+
 namespace Tyuiu.RogovichID.Sprint3.Task5.V22
 {
     class Program
@@ -18,7 +19,7 @@ namespace Tyuiu.RogovichID.Sprint3.Task5.V22
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Используя вложенные циклы вычислить сумму ряда по формуле:             *");
-            Console.WriteLine("* y = Sum(i=1..3) Sum(k=1..12) (x^3 * sin(k)) + 2 при x = 2              *");
+            Console.WriteLine("* y = Sum(i=1..3) Sum(k=1..12) (x^3 * sin(k) + 2), x = 2                 *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                       *");
             Console.WriteLine("***************************************************************************");
@@ -41,7 +42,7 @@ namespace Tyuiu.RogovichID.Sprint3.Task5.V22
 
             double res = ds.GetSumSumSeries(x, startValue1, startValue2, stopValue1, stopValue2);
 
-            Console.WriteLine("Сумма ряда = " + res);
+            Console.WriteLine("Сумма ряда = " + res.ToString("F3"));
 
             Console.ReadKey();
         }

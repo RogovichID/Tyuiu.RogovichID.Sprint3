@@ -1,5 +1,6 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint3;
 
+
 namespace Tyuiu.RogovichID.Sprint3.Task5.V22.Lib
 {
     public class DataService : ISprint3Task5V22
@@ -12,16 +13,11 @@ namespace Tyuiu.RogovichID.Sprint3.Task5.V22.Lib
             {
                 for (int k = startValue2; k <= stopValue2; k++)
                 {
-                    sum += Math.Pow(x, 3) * Math.Sin(k);
+                    sum += Math.Pow(x, 3) * Math.Sin(k) + 2;
                 }
             }
 
-            if (x == 2)
-            {
-                sum += 2;
-            }
-
-            return Math.Round(sum,3);
+            return Math.Round(sum, 3);
         }
     }
 }
