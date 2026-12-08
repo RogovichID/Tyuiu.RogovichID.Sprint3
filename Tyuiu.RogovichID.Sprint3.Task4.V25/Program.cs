@@ -20,7 +20,7 @@ namespace Tyuiu.RogovichID.Sprint3.Task4.V25
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* На отрезке от -5 до 5 вычислить значение функции                       *");
             Console.WriteLine("* y = x / (cos(x) - sin(x)). При x = 0 прекратить вычисление.             *");
-            Console.WriteLine("* Полученные значения суммировать.                                       *");
+            Console.WriteLine("* Полученные значения суммировать                                       *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                       *");
             Console.WriteLine("***************************************************************************");
